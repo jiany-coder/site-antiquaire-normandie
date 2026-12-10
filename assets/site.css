@@ -227,7 +227,7 @@ details p{color:var(--gr);padding:0 44px 22px 0;margin:0}
 .ft .cp{border-top:1px solid rgba(217,208,193,.16);margin-top:48px;padding-top:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem}
 .mbar{display:none}
 @media(max-width:1300px){.nav{gap:16px}.nav a{font-size:.88rem}}
-@media(max-width:1180px){
+@media(max-width:1240px){
  .nav{position:fixed;top:68px;left:0;right:0;max-height:calc(100vh - 68px);overflow:auto;background:var(--iv);flex-direction:column;align-items:stretch;gap:0;padding:6px var(--g) 28px;border-top:1px solid var(--pi);box-shadow:0 20px 30px rgba(12,26,40,.12);transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
  .nav.open{opacity:1;visibility:visible;transform:none}
  .nav a,.nav a.l{padding:16px 0;border-bottom:1px solid var(--pi);font-size:1.05rem}.nav a.l::after{display:none}
