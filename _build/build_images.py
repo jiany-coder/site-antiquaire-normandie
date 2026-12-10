@@ -25,6 +25,8 @@ for key, m in man.items():
         if im.mode == "RGBA":
             bg = Image.new("RGB", im.size, (12, 26, 40)); bg.paste(im, mask=im.split()[3]); im = bg
         im = im.convert("RGB")
+        if m.get("crop"):
+            t, btm = m["crop"]; im = im.crop((0, round(im.height * t), im.width, round(im.height * btm)))
         for w in m["widths"]:
             h = round(im.height * w / im.width)
             im.resize((w, h), Image.LANCZOS).save(os.path.join(OUT, "%s-%d.webp" % (key, w)), "WEBP", quality=80, method=6)

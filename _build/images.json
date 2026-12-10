@@ -6,46 +6,53 @@
    960,
    1440,
    1920
-  ]
+  ],
+  "crop": null
  },
  "salon": {
   "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/antiquites-Normandie-table-chaises.jpg",
   "widths": [
    480,
    720
-  ]
+  ],
+  "crop": null
  },
  "boutique": {
   "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/ANTIQUITES-NORMANDIE.jpg",
   "widths": [
    400
-  ]
+  ],
+  "crop": null
  },
  "malles": {
   "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/Malles-Coffres-Antiquites.jpg",
   "widths": [
    480,
    740
-  ]
+  ],
+  "crop": null
  },
  "argenterie": {
   "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/Argenterie-Objets-Anciens.jpg",
   "widths": [
    480,
    740
-  ]
+  ],
+  "crop": null
  },
  "fer": {
   "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/FER-METAL-ANTIQUAIRE-BROCANTEUR.jpg",
   "widths": [
    360
-  ]
+  ],
+  "crop": null
  },
  "vase": {
   "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/VASE-ELEPHANT.png",
   "widths": [
    289
-  ]
+  ],
+  "crop": null
  },
  "violon": {
   "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/Violon-Stradivarius-Antiquaire-Rouen-NORMANDIE-FRANCE-scaled.jpg",
@@ -54,7 +61,8 @@
    960,
    1440,
    1920
-  ]
+  ],
+  "crop": null
  },
  "armoire": {
   "src": "https://antiquaire-normandie.fr/wp-content/uploads/2025/06/2a6657b3-a46c-4bce-aaf3-7a5aeca68e90.png",
@@ -62,6 +70,10 @@
    480,
    960,
    1024
+  ],
+  "crop": [
+   0.2,
+   0.86
   ]
  },
  "lampe": {
@@ -70,6 +82,10 @@
    480,
    960,
    1024
+  ],
+  "crop": [
+   0.2,
+   0.86
   ]
  },
  "globe": {
@@ -78,6 +94,10 @@
    480,
    960,
    1024
+  ],
+  "crop": [
+   0.2,
+   0.86
   ]
  },
  "bronze": {
@@ -86,6 +106,10 @@
    480,
    960,
    1024
+  ],
+  "crop": [
+   0.13,
+   0.89
   ]
  },
  "_logo": {

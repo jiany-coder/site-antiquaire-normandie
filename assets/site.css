@@ -94,7 +94,7 @@ p{margin:0 0 1.1em}
 .sv .ph{overflow:hidden;background:var(--bl2);margin-bottom:20px}
 .sv img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
 .sv:hover img{transform:scale(1.035)}
-.sv .num{font:italic 400 .95rem/1 var(--serif);color:var(--bz2);margin-bottom:10px}
+.sv .num{font:500 .78rem/1 var(--sans);letter-spacing:.24em;color:var(--bz2);margin-bottom:10px}
 .sv h3{margin-bottom:8px;transition:color .2s}
 .sv p{color:var(--gr);font-size:.96rem;margin-bottom:14px}
 .sv .more{margin-top:auto;font-weight:600;font-size:.9rem;color:var(--bl2)}
@@ -120,7 +120,7 @@ p{margin:0 0 1.1em}
 /* methode */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px)}
 .step-i{border-top:1px solid var(--bz);padding-top:22px}
-.step-i b{display:block;font:italic 400 2.3rem/1 var(--serif);color:var(--bz);margin-bottom:14px}
+.step-i b{display:block;font:500 2.3rem/1 var(--serif);color:var(--bz);margin-bottom:14px}
 .step-i h3{font-size:1.3rem}
 .step-i p{color:var(--gr);margin:0}
 /* zones */
