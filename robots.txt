@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://antiquaire-normandie.fr/sitemap.xml
