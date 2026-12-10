@@ -263,6 +263,11 @@ details p{color:var(--gr);padding:0 44px 22px 0;margin:0}
 @media(max-width:600px){
  body{font-size:16.5px}
  .brand small{display:none}.brand b{font-size:1.06rem}
+}
+@media(max-width:480px){
+ .brand{gap:10px;flex:0 1 auto;min-width:0}.brand b{white-space:normal;font-size:1rem;line-height:1.1;max-width:7.5em}
+}
+@media(max-width:600px){
  .svc{grid-template-columns:1fr}.sv.big:first-child{grid-column:auto}
  .opts,.g2{grid-template-columns:1fr}
  .zn{grid-template-columns:1fr}.zn>div:last-child{grid-column:auto}
