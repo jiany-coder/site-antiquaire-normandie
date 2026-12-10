@@ -9,6 +9,12 @@ function track(ev,p){var o={event:ev};for(var k in (p||{}))o[k]=p[k];window.data
 var hd=document.querySelector('.hd');
 function onS(){if(hd)hd.classList.toggle('sc',window.scrollY>24);}
 window.addEventListener('scroll',onS,{passive:true});onS();
+(function(){var els=[].slice.call(document.querySelectorAll('[data-r]'));if(!els.length)return;
+function all(){els.forEach(function(e){e.classList.add('v');});}
+if(!('IntersectionObserver' in window)){all();return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('v');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+els.forEach(function(e){io.observe(e);});setTimeout(all,6000);})();
+
 var bg=document.getElementById('burger'),nv=document.getElementById('nav');
 function closeNav(){nv.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.setAttribute('aria-label','Ouvrir le menu');}
 if(bg&&nv){
