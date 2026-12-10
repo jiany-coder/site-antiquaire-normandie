@@ -1,7 +1,8 @@
 # Antiquaire Normandie
-> Antiquaire à Rouen (M. Alfred Mayer) : débarras de maison, rachat de meubles et objets anciens, estimation à domicile en Seine-Maritime (76) et dans le Calvados (14).
+> Alfred Mayer, antiquaire à Rouen : estimation et rachat d'antiquités, de meubles anciens, de bijoux et de tableaux, débarras de maisons et de successions en Seine-Maritime (76) et dans le Calvados (14).
 
 - Téléphone : 06 20 51 00 64
 - Email : contact@antiquaire-normandie.fr
+- Demande d'estimation : /demande-estimation/
+- Services : /rachat-meubles-anciens/, /rachat-antiquites/, /estimation-antiquites/, /debarras-maison/, /debarras-succession/
 - Zones : /debarras-seine-maritime/ et /debarras-calvados/
-- Services : /debarras-maison/, /debarras-succession/, /rachat-meubles-objets-anciens/, /estimation-antiquites/
