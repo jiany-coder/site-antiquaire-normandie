@@ -1,0 +1,94 @@
+{
+ "hero": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/antiquites-Normandie.jpeg",
+  "widths": [
+   480,
+   960,
+   1440,
+   1920
+  ]
+ },
+ "salon": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/antiquites-Normandie-table-chaises.jpg",
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "boutique": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/ANTIQUITES-NORMANDIE.jpg",
+  "widths": [
+   400
+  ]
+ },
+ "malles": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/Malles-Coffres-Antiquites.jpg",
+  "widths": [
+   480,
+   740
+  ]
+ },
+ "argenterie": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/Argenterie-Objets-Anciens.jpg",
+  "widths": [
+   480,
+   740
+  ]
+ },
+ "fer": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/FER-METAL-ANTIQUAIRE-BROCANTEUR.jpg",
+  "widths": [
+   360
+  ]
+ },
+ "vase": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/VASE-ELEPHANT.png",
+  "widths": [
+   289
+  ]
+ },
+ "violon": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/Violon-Stradivarius-Antiquaire-Rouen-NORMANDIE-FRANCE-scaled.jpg",
+  "widths": [
+   480,
+   960,
+   1440,
+   1920
+  ]
+ },
+ "armoire": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2025/06/2a6657b3-a46c-4bce-aaf3-7a5aeca68e90.png",
+  "widths": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "lampe": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2025/06/9d327cb7-0e52-45d4-b677-6254f170626d.png",
+  "widths": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "globe": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2025/06/cb02c459-6c06-45e5-8a0b-aa3d3d30836e.png",
+  "widths": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "bronze": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2025/06/85ce94c1-7742-43d4-a2fb-9295b38d33e6.png",
+  "widths": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "_logo": {
+  "src": "https://antiquaire-normandie.fr/wp-content/uploads/2022/11/IMG_20211111_152047.jpg"
+ }
+}
