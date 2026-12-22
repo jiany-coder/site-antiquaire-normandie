@@ -8,10 +8,25 @@ OUT = os.path.join(ROOT, "images")
 os.makedirs(OUT, exist_ok=True)
 man = json.load(open(os.path.join(ROOT, "_build", "images.json")))
 
-def get(url):
+FALLBACK = "https://site-antiquaire-normandie.pages.dev"  # derniere version publiee (contient les originaux copies sous /wp-content/uploads/)
+def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (site build)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
+def get(url):
+    path = url.split("://", 1)[1].split("/", 1)[1]  # wp-content/uploads/...
+    last = None
+    for u in (url, FALLBACK + "/" + path):
+        try:
+            data = fetch(u)
+            Image.open(io.BytesIO(data)).verify()  # refuse une page HTML d'erreur
+            dst = os.path.join(ROOT, path)  # on republie l'original au meme chemin que l'ancien site (SEO images)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            open(dst, "wb").write(data)
+            return data
+        except Exception as e:
+            last = e
+    raise last
 
 errors = 0
 for key, m in man.items():
