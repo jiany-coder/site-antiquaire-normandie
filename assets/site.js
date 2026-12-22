@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-var PHONE='06 20 51 00 64',TEL='+33620510064';
+var PHONE='06 20 51 00 64',TEL='+33620510064',MAIL='contact@antiquaire-normandie.fr';
 /* Destination des demandes : FormSubmit (email contact@antiquaire-normandie.fr, pieces jointes comprises). */
 var ENDPOINT='https://formsubmit.co/ajax/contact@antiquaire-normandie.fr';
 window.dataLayer=window.dataLayer||[];
@@ -127,7 +127,23 @@ function Form(root){
    img.src=u;
   });
  }
- function fail(btn,lab,msg){busy=false;btn.disabled=false;btn.innerHTML=lab;err((msg||'Votre demande n’a pas pu être envoyée.')+' Rien n’a été transmis. Réessayez dans un instant ou appelez Alfred Mayer au <a href="tel:'+TEL+'" data-w="erreur-formulaire">'+PHONE+'</a>.');track('form_error');}
+ function mailtoLink(kind){
+  var L=[];
+  L.push('Type de demande : '+(kind==='rappel'?'Rappel telephonique':typeLabel(S.type)));
+  L.push('Nom et prenom : '+S.nom);
+  L.push('Telephone : '+S.tel);
+  L.push('E-mail : '+(S.email||'Non renseigne'));
+  L.push('Ville : '+S.ville);
+  if(kind!=='rappel'){
+   L.push('');L.push('Description :');L.push(S.desc||'');
+   L.push('');L.push('Disponibilites : '+(S.dispo.join(', ')||'Non precise'));
+   if(S.photos.length)L.push('Photos : '+S.photos.length+' photo(s) a joindre a cet e-mail.');
+  }
+  L.push('');L.push('Page : '+location.href);
+  var suj=(kind==='rappel'?'Rappel demande : ':'Demande '+typeLabel(S.type).toLowerCase()+' : ')+S.nom+' ('+S.ville+')';
+  return 'mailto:'+MAIL+'?subject='+encodeURIComponent(suj)+'&body='+encodeURIComponent(L.join('\n'));
+ }
+ function fail(btn,lab,msg){busy=false;btn.disabled=false;btn.innerHTML=lab;err((msg||'Votre demande n’a pas pu être envoyée.')+' Rien n’a été transmis. Deux solutions immédiates : <a href="'+mailtoLink(window.__fk||'estimation')+'" data-w="erreur-formulaire-mail">envoyer par e-mail</a> (votre messagerie s’ouvre avec la demande déjà remplie) ou appeler Alfred Mayer au <a href="tel:'+TEL+'" data-w="erreur-formulaire">'+PHONE+'</a>.');track('form_error');}
  function done(kind){
   track('generate_lead',{form_type:kind,demande:S.type||'rappel'});
   root.innerHTML='<div class="done stp"><div class="tick" aria-hidden="true"></div><h3 class="q" tabindex="-1">'+(kind==='rappel'?'Demande de rappel envoyée':'Votre demande est envoyée')+'</h3><p class="qs">Merci '+esc(S.nom.split(' ')[0])+'. Alfred Mayer vous recontacte au '+esc(S.tel)+'.</p><p class="qs">Pour une demande urgente : <a href="tel:'+TEL+'" data-w="confirmation">'+PHONE+'</a></p></div>';
@@ -138,6 +154,7 @@ function Form(root){
   var btn=root.querySelector(kind==='rappel'?'[data-a=cbsend]':'[data-a=send]'),lab=btn.innerHTML,e=root.querySelector('#er');if(e)e.hidden=true;
   if(kind==='rappel'){S.nom=val('#c-nom');S.tel=val('#c-tel');S.ville=val('#c-ville');var a=S.nom.length>=2,b=telOk(S.tel),c=S.ville.length>=2;fe('c-nom',!a);fe('c-tel',!b);fe('c-ville',!c);if(!a||!b||!c)return;if(!root.querySelector('#c-ok').checked){err('Cochez la case d’accord pour être rappelé.');return;}}
   else{S.consent=root.querySelector('#f-ok').checked;if(!S.consent){err('Cochez la case d’accord pour envoyer votre demande.');return;}}
+  window.__fk=kind;
   var hp=root.querySelector('input[name=_honey]');if(hp&&hp.value){done(kind);return;}
   var fd=new FormData();
   fd.append('_subject',(kind==='rappel'?'Rappel demandé : ':'Demande '+typeLabel(S.type).toLowerCase()+' : ')+S.nom+' ('+S.ville+')');
